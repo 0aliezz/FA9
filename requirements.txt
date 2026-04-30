@@ -1,0 +1,10 @@
+streamlit
+requests
+pdfplumber
+pandas
+openpyxl
+python-dotenv
+akshare
+beautifulsoup4
+lxml
+reportlab
